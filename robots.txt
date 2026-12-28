@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://aadityapareek-apps.github.io/guesswala-game/sitemap.xml
